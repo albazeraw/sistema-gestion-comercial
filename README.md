@@ -98,6 +98,34 @@ El sistema contará con **inicio de sesión mediante usuario y contraseña**, di
    - Validaciones completas y diseño final.  
 
 ---
+## 📸 Capturas del sistema
+
+### Inicio de sesión
+![Login](capturas/login.webp)
+
+### Panel principal
+![Dashboard](capturas/dashboard.webp)
+
+### Registro de ventas
+![Ventas](capturas/nueva-venta.webp)
+
+### Facturación
+![Factura](capturas/factura.webp)
+
+### Resumen de ventas y cierre de caja
+![Resumen de ventas](capturas/resumen-ventas.webp)
+
+### Gestión de productos
+![Productos](capturas/productos.webp)
+
+### Gestión de stock
+![Stock](capturas/stock.webp)
+
+### Registro de compras
+![Compras](capturas/nueva-compra.webp)
+
+[Ver todas las capturas del sistema](capturas/)
+
 
 ## 👥 Equipo de Desarrollo
 
